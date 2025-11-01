@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form in html</title>
+</head>
+<body>
+    
+    <h1>Student form</h1>
+
+    <form action="" autocomplete="off" method="">
+        <fieldset>
+            <legend>Student Informations</legend>
+            
+            <label for="sn">Student Name</label>
+            <input type="text" id="sn" name="sname"placeholder="Enter your name" required>     <br><br>
+           
+            <label for="pn">Phone Number</label>
+            <input type="text" id="pn" name="snumber" placeholder="Enter your Number" maxlength="10">   <br><br>
+            
+            <label for="pd">Password</label>
+            <input type="password" id="pd" name="spassword" placeholder="Enter your password" minlength="8">     <br><br>
+    
+            <label for="sa">Student age</label>
+            <input type="number" name="sage" id="sa" placeholder="Enter your age">   <br><br>
+
+            <label for="se">Student Email</label>
+            <input type="email" name="Semail" id="se" placeholder="Enter your Email" value="student@gmail.com" readonly>   <br><br>
+
+             <label for="">Subjects</label><br>
+             <label for="HTML">HTML</label>
+             <input type="checkbox" name="sub1" id="HTML" value="HTML">
+
+             <label for="CSS">CSS</label>
+             <input type="checkbox" name="sub2" id="CSS" value="CSS">
+
+             <label for="Javascript">Javascript</label>
+             <input type="checkbox" name="sub3" id="Javascript" value="js">  <br><br>
+
+             <label for="">Select Gender</label><br>
+             <label for="male">Male</label>
+             <input type="radio" name="gender" id="male" value="male">
+
+             <label for="female">Female</label>
+             <input type="radio" name="gender" id="female" value="female">
+
+             <label for="others">Others</label>
+             <input type="radio" name="gender" id="others" value="others"><br><br>
+
+             <label for="date">Date of Birth</label>
+             <input type="date" name="date" id="date"><br><br>
+
+             <label for="address">Your Address</label><br>
+             <textarea name="address" id="address" cols="30" rows="10" placeholder="Enter your address"></textarea><br><br>
+
+             <label for="">Select the course</label><br>
+             <select name="course" id="">
+                <option value=""></option>
+                <option value="java">Java Full Stack</option>
+                <option value="python">Python Full Stack</option>
+                <option value="manual">Manual Testing</option>
+             </select><br><br>
+
+             <label for="salary">Expected salary</label>
+             <input type="range" name="salary" id="salary" min="50000" max="1000000"><br><br>
+
+
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+            <input type="submit" value="Submit by Input">
+            <input type="reset" value="Reset by Input">
+        </fieldset>
+
+
+
+
+
+
+
+    </form>
+</body>
+</html>
