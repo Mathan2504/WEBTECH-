@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box{
+   
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     
+    background-attachment: fixed;
+}
+.box >h1{
+    color: white;
+    text-transform: uppercase;
+}
+#box1{
+     background-image: url("https://m.media-amazon.com/images/I/71Xg-xZlFDL._UF1000,1000_QL80_.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+
+}
+#box2{
+    background-image: url("https://cf-images.us-east-1.prod.boltdns.net/v1/static/5359769168001/0a823cb0-01a9-4835-a348-c64187783ccb/d37cb96c-805c-4aa2-9f2f-e62d9eb814c7/1280x720/match/image.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#box3{
+    background-image: url("https://play-lh.googleusercontent.com/R3oQgp4euQlsXUDaYuMes3K8JGtifoD-wrvHkq6q0xTYcROLiuYPqz3OBTZVWlrTq_k");
+     background-repeat: no-repeat;
+    background-size: cover;
+}
+#box4{
+    background-image: url("https://www.shutterstock.com/image-vector/july-7-2023-vector-illustration-260nw-2329085079.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}

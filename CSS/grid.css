@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-color: orange;
+    display: grid;
+    /* grid-template-columns: 160px 290px 340px; */
+    /* grid-template-columns: 1fr 2fr 1fr ; */
+    grid-template-columns: 200px 250px 350px;
+    
+    /* grid-template-rows: 100px 150px 200px 100px; */
+    grid-auto-rows: 100px;
+    justify-content: center;
+    align-content: center;
+    gap: 10px;
+
+}
+.outer > .box{
+    /* border: 2px solid white; */
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    box-shadow: 2px 3px 4px black;
+    transition: all 1.5s ease-in;
+    
+}
+.outer > .box:hover{
+    transform: scale(1.1);
+}
+.outer > #box1{
+    grid-column: span 3;
+    background-color: brown;
+    
+}
+.outer > #box2{
+    grid-row: span 2;
+    background-color: aqua;
+}
+.outer > #box3{
+ grid-column: span 2;
+ background-color: blue;
+}
+.outer > #box4{
+    background-color: blueviolet;
+
+}
+.outer > #box5{
+background-color: chocolate;
+}
+.outer > #box6{
+    background-color: red;
+
+}
+.outer > #box7{
+
+    background-color: green;
+}
+.outer > #box8{
+ grid-row: span 2;
+ background-color: yellow;
+}
+.outer > #box9{
+background-color: chartreuse;
+}
+.outer > #box10{
+    background-color: orangered;
+
+}

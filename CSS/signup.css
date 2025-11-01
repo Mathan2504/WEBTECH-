@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    background-color: rgb(224, 202, 202);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+main > section{
+
+    width: 40%;
+    margin-top: 30px;
+    margin-bottom: 60px;
+    margin-right: 270px;
+    
+}
+main >  #top{
+    margin-left: 200px;
+    margin-bottom: 95px;
+}
+main > #top > img{
+    width: 50%;
+}
+main >  #top > p{
+    font-size: 30px;
+    margin-left: 25px;
+}
+main > section > #bottom{
+    background-color: white;
+    border-radius: 5px;
+    padding: 20px 10px;
+  /* width: 80%;
+  justify-content: center;
+  display: flex; */
+
+    
+}
+main > section > #bottom > form >input{
+    width: 100%;
+    height: 40px;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    border: 1px solid gray;
+
+}
+main > section > #bottom > form >input:focus{
+    border-color: blueviolet;
+}
+main > section > #bottom > form >button{
+    width: 100%;
+    height: 40px;
+    margin-top: 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+main > section > #bottom > form > a{
+    text-decoration: none;
+    justify-content: center;
+    display: flex;
+    margin-top: 20px;
+    color: blue;
+}
+main > section > #bottom > form > a:hover{
+    text-decoration: underline;
+}
+.creat{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    border-top: 1px solid gray;
+    
+   
+}
+.creat > button{
+ background-color: rgb(36, 175, 36);
+ width: 50%;
+ height: 40px;
+ border: none;
+ color: white;
+ font-weight: bold;
+ margin-top: 20px;
+ border-radius: 5px;
+ font-size: 15px;
+}
+main > section > .last{
+    display: flex;
+    margin-top: 10px;
+    justify-content: center;
+    gap: 10px;
+}
+main > section > .last >a{
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+.last > a:hover{
+    text-decoration: underline;
+}
+

@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-image: linear-gradient(to right,violet,white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner{
+    width: 40%;
+    background-image: linear-gradient(to right,yellow,orange);
+    height: 80%;
+    border-radius: 20px;
+    padding: 10px;
+    position: relative;
+}
+.inner > img{
+    height: 500px;
+    position: relative;
+    
+}
+.inner > .burger{
+    position: absolute;
+    bottom: 0;
+}
+.inner > .drink{
+    position: absolute;
+    
+}
+.inner > .discount{
+    position: absolute;
+    bottom: 0;
+    height: 300px;
+}

@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.outer{
+    height: 100vh;
+    
+    display: flex;
+    justify-content: center;
+}
+.outer > .inner{
+    width: 80%;
+    height: 100%;
+    background-color: white;
+}
+.inner > nav{
+    height: 90px;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav > ul{
+    display: flex;
+    gap: 25px;
+}
+nav > ul > li{
+    text-transform: uppercase;
+    list-style: none;
+    letter-spacing: 2px;
+    font-weight: bold;
+    cursor: pointer;
+    position: relative;
+
+}
+ ul > li::after{
+    content: "";
+    height: 3px;
+    width: 0%;
+    background-color: orangered;
+    position: absolute;
+    transition: width 1s ease-in;
+    bottom: 0;
+    left: 0;
+
+}
+ul > li:hover::after{
+width: 100%;
+
+}
+nav > button{
+    background-color: orangered;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    text-transform: uppercase;
+    width: 180px;
+    height: 40px;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 2s linear;
+}
+nav > button:hover{
+    transform: scale(1.1);
+}
+.main{
+    display: flex;
+    height: calc(100vh - 90px);
+}
+.main > .left{
+    flex-basis: 50%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.main > .right{
+    flex-basis: 50%;
+    
+}
+.main > .left > button{
+    background-color: orangered;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    text-transform: uppercase;
+    width: 200px;
+    height: 40px;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 2s linear;
+
+}
+.left > button:hover{
+    transform: scale(1.05);
+}
+.left > h1{
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    animation: up_down 4s linear infinite;
+}
+@keyframes up_down {
+    0%{
+transform: translateY(30px);
+opacity: 0;
+    }
+    30%{
+      transform: translateY(0);
+      opacity: 1;
+    }
+    70%{
+transform: translateY(0);
+opacity: 1;
+    }
+    100%{
+transform: translateY(-30px);
+opacity: 0;
+    }
+}
+.right > .circle{
+    height: 450px;
+    width: 450px;
+    background-color: orangered;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 10px;
+}
+.right > img{
+    position: absolute;
+    height: 65%;
+    bottom: 10px;
+    transition: all 2s ease-in;
+}
+.right > img:hover{
+    transform: scale(1.05);
+}
+span{
+    color: yellow;
+}

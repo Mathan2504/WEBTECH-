@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    display: flex;
+}
+.left{
+    flex-basis: 55%;
+    background-image: linear-gradient(to right,orange,orangered);
+    clip-path: ellipse(75% 100% at 0% 50%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    
+}
+.left > h1{
+    text-transform: capitalize;
+    margin-left: 25%;
+    margin-bottom: 20px;
+    font-size: 40px;
+    color: white;
+}
+.left > p{
+    margin-left: 25%;
+    font-size: 30px;
+    color: white;
+
+}
+.right{
+    flex-basis: 45%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+.right > p{
+    font-size: 25px;
+    color: orangered;
+    font-style: italic;
+}
+.right > img{
+    height: 100px;
+    margin-bottom: 20px;
+    
+}
+.right >input{
+    width: 60%;
+    height: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    padding: 10px;
+    border: none;
+    background-image: linear-gradient(to right,orange,orangered);
+     
+    
+}
+.right > input::placeholder{
+    text-align: center;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.right > button{
+    width: 25%;
+    height: 30px;
+    margin-top: 10px;
+    border-radius: 20px;
+    border: none;
+    background-image: linear-gradient(to right,orange,orangered);
+    margin-bottom: 10px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+
+}
+.bottom {
+    display: flex;
+    gap: 30px;
+}
+.bottom > a{
+    color: orangered;
+    text-decoration: none;
+}

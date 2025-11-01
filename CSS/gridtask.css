@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-image: linear-gradient(orangered,white,orange);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+
+
+}
+.outer > .inner{
+    height: 70%;
+    width: 90%;
+     display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 150px 150px 150px;
+    gap: 10px;
+    margin-top: 20px;
+}
+.inner > .box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    border-radius: 5px;
+    color: white;
+    text-transform: uppercase;
+    box-shadow: 2px 3px 2px black;
+    transition: all 2s linear ;
+    
+}
+.inner > #box1{
+    grid-row: span 2;
+  background-image: url("https://images.stockcake.com/public/8/4/6/846d2b6a-4e7f-4015-a6a6-34e4e681714d_large/snowy-mountain-peak-stockcake.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+
+}
+.inner > .box:hover{
+    background-position: center;
+    
+}
+.inner > #box2{
+background-image: url("https://media.istockphoto.com/id/467367026/photo/perfect-sky-and-ocean.jpg?s=612x612&w=0&k=20&c=LZYFRxIhuKQom3l-kR3TLN7GikSJYJz9NRglQ3nngBw=");
+background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.inner > #box3{
+    background-image: url("https://img.freepik.com/free-photo/city-park_1127-3330.jpg?semt=ais_hybrid&w=740&q=80");
+background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.inner > #box4{
+    grid-column: span 2;
+    background-image: url("https://www.shutterstock.com/image-photo/sunrice-on-beach-little-island-260nw-2036289140.jpg");
+background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.inner > #box5{
+    background-image: url("https://t3.ftcdn.net/jpg/01/34/53/74/360_F_134537443_VendrqyXIWyHrZgxdIsfyKUost734JDP.jpg");
+background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+}
+.inner > #box6{
+    background-image: url("https://media.istockphoto.com/id/1260435608/photo/sunflowers-in-the-field-summertime-agricultural-background.webp?b=1&s=612x612&w=0&k=20&c=NFKgeqP6VS_jttBAa4yQUokR3EqvXbqPJenuhRDVXRI=");
+background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+}
+.inner > #box7{
+    background-image: url("https://media.istockphoto.com/id/674833094/photo/cherry-tree-blossom.jpg?s=612x612&w=0&k=20&c=Mcdqod2YZRzIbP3juutyYe2warEFMWHrBsvOoB1xFAc=");
+background-repeat: no-repeat;
+    background-size: cover;
+    
+    
+}
+.outer > h1{
+    position:relative;
+    animation: up_down 4s ease-in infinite;
+
+}
+@keyframes up_down {
+    0%{
+        transform: translateY(30px);
+        opacity: 0;
+    }
+20%{
+    transform: translateY(0);
+    opacity: 1;
+}
+80%{
+    transform: translate(0);
+    opacity: 1;
+}
+
+    100%
+    {
+    transform: translateY(-100px);  
+    opacity: 0;
+     
+    }
+    
+}
+.outer > h1::after{
+    content: "";
+    height: 3px;
+    width: 0%;
+    background-image: linear-gradient(to right,white,black);
+    position: absolute;
+    transition: width 2s ease-in;
+    bottom: 0;
+    left    : 0;
+}
+.outer > h1:hover::after{
+    width: 100%;
+}

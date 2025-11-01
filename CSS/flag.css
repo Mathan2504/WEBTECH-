@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.top{
+    height: 33vh;
+    background-color: orange;
+}
+.center{
+    height: 34vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.bottom{
+    height: 33vh;
+    background-color: green;
+}
+.center > img{
+    height: 250px;
+    animation: round 5s linear infinite;
+    
+}
+@keyframes round {
+    from{
+
+    }
+    to{
+        transform: rotate(360deg);
+    }
+    
+}
